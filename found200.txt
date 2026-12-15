@@ -1,0 +1,3 @@
+https://nazirova.com/index -> 200
+https://nazirova.com/about -> 200
+https://nazirova.com/blog -> 200
